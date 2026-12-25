@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ticketing SaaS foundation
 
 A Java 21 / Spring Boot backend and React / TypeScript frontend for a multi-tenant ticket management platform. The backend includes identity and tenant persistence/services, global account registration and login, secure session logout, and platform Super Admin tenant management.
@@ -207,3 +208,7 @@ Vite prints the local development URL (normally `http://localhost:5173`). To cre
 ## Database migrations
 
 Flyway scans `backend/src/main/resources/db/migration` for versioned SQL migrations. V1 creates identity and tenant tables, V2 creates Spring Session JDBC tables, V3 widens the user password-hash column, V4 creates service catalog and subscription plan tables, V5 creates tenant subscription history, V6 creates tenant-scoped ticket persistence, V7 adds ticket assignments/comments and collaboration indexes, V8 creates tenant-scoped audit-event persistence and its query indexes, and V9 creates in-app notification persistence and indexes. Spring Session schema auto-initialization is disabled so Flyway remains the sole schema manager. See the migration directory README before adding future migrations.
+=======
+# pfe-saas-ticketing-platform
+Multi-tenant SaaS support ticketing platform built with Spring Boot and React.
+>>>>>>> 1df335efd5d0d45a847b9b6f9b3b734a0be2ba7f
